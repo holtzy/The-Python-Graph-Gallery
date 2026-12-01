@@ -121,6 +121,11 @@ export default function Parallel() {
             caption="A polished slope chart made with Python, Seaborn and Matplotlib"
             linkTo="/web-slope-chart-matplotlib"
           />
+          <ChartImageContainer
+            imgName="602-slope-chart-for-rank-changes"
+            caption="Compare rank positions with a shared scale in Matplotlib"
+            linkTo="/602-slope-chart-for-rank-changes"
+          />
         </ChartGrid>
       </div>
 
