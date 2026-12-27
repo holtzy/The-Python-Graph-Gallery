@@ -318,6 +318,11 @@ export default function Page() {
         </p>
         <ChartGrid>
           <ChartImageContainer
+            imgName="691-kbo-final-score-scatterplot"
+            caption="Use marker area to show how often a score repeats"
+            linkTo="/691-kbo-final-score-scatterplot"
+          />
+          <ChartImageContainer
             imgName="130_Basic_Matplotlib_Scatterplot"
             caption="Most basic scatterplot with Matplotlib"
             linkTo="/130-basic-matplotlib-scatterplot"
